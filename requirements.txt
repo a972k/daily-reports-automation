@@ -1,0 +1,10 @@
+# Daily Reports Automation - Required Python Libraries
+# 
+# SETUP ORDER (do these steps in order):
+# 1. pip install -r requirements.txt
+# 2. aws configure
+# 3. Edit variables.py (change BUCKET_NAME to something unique)
+# 4. python main.py
+
+# AWS SDK for Python - handles all Amazon S3 operations
+boto3>=1.26.0
